@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "content-camel": {
+      "type": "http",
+      "url": "https://mcp.contentcamel.io/mcp"
+    }
+  }
+}

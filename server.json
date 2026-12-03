@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.contentcamel/content-camel",
+  "title": "Content Camel",
+  "description": "Find, share and track sales content from Claude or ChatGPT: search, prospect pages, who opened.",
+  "websiteUrl": "https://www.contentcamel.io/help/ai-assistants/",
+  "repository": {
+    "url": "https://github.com/Content-Camel/content-camel-for-claude",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.contentcamel.io/mcp"
+    }
+  ]
+}

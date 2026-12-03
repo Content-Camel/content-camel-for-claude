@@ -1,0 +1,17 @@
+{
+  "name": "content-camel-for-claude",
+  "owner": {
+    "name": "Content Camel",
+    "url": "https://www.contentcamel.io"
+  },
+  "metadata": {
+    "description": "The Content Camel plugin for Claude: find, share and track sales content."
+  },
+  "plugins": [
+    {
+      "name": "content-camel",
+      "source": "./",
+      "description": "Find, share and track sales content from Claude."
+    }
+  ]
+}
