@@ -3,6 +3,7 @@
   "displayName": "Content Camel",
   "version": "1.0.0",
   "description": "Find the right sales content, build a page for a prospect, and see who opened it, using your company's Content Camel library from inside Claude.",
+  "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "Content Camel",
     "url": "https://www.contentcamel.io"

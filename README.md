@@ -1,4 +1,4 @@
-<img src="assets/icon.png" alt="Content Camel" width="96" height="96">
+<img src=".claude-plugin/icon.png" alt="Content Camel" width="96" height="96">
 
 # Content Camel for Claude
 
@@ -117,6 +117,6 @@ This plugin contains no code that runs on your computer. It declares one connect
 - `.claude-plugin/plugin.json`, `.mcp.json`, `skills/`: the Claude plugin.
 - `.claude-plugin/marketplace.json`: lets Claude Code install the plugin from this repository.
 - `server.json`: the connector's entry in the official MCP registry (`io.contentcamel/content-camel`).
-- `assets/icon.png`: the Content Camel icon.
+- `.claude-plugin/icon.png`: the Content Camel icon.
 
 The Content Camel server itself is hosted by Content Camel and is not part of this repository. Licensed under MIT; see [LICENSE](LICENSE).
