@@ -1,5 +1,3 @@
-<img src=".claude-plugin/icon.png" alt="Content Camel" width="96" height="96">
-
 # Content Camel for Claude
 
 Content Camel is where a company keeps the content its sales team sends: decks, case studies, one-pagers, videos. Marketing curates it; reps share it as tracked links and prospect pages, and see who opened what. This repository holds the Content Camel connector and a Claude plugin that teaches Claude two everyday sales workflows, so you can ask for content in plain words, build a page for a buyer, and check who opened it without leaving your assistant.
@@ -117,6 +115,5 @@ This plugin contains no code that runs on your computer. It declares one connect
 - `.claude-plugin/plugin.json`, `.mcp.json`, `skills/`: the Claude plugin.
 - `.claude-plugin/marketplace.json`: lets Claude Code install the plugin from this repository.
 - `server.json`: the connector's entry in the official MCP registry (`io.contentcamel/content-camel`).
-- `.claude-plugin/icon.png`: the Content Camel icon.
 
 The Content Camel server itself is hosted by Content Camel and is not part of this repository. Licensed under MIT; see [LICENSE](LICENSE).
