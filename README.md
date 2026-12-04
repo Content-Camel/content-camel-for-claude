@@ -1,6 +1,6 @@
 # Content Camel for Claude
 
-Content Camel is where a company keeps the content its sales team sends: decks, case studies, one-pagers, videos. Marketing curates it; reps share it as tracked links and prospect pages, and see who opened what. This repository holds the Content Camel connector and a Claude plugin that teaches Claude two everyday sales workflows, so you can ask for content in plain words, build a page for a buyer, and check who opened it without leaving your assistant.
+Content Camel is a sales and buyer enablement platform: where a company keeps the content its sales team sends, such as decks, case studies, one-pagers and videos. Marketing curates it; reps share it as tracked links and prospect pages (deal rooms), and see who opened what. This repository holds the Content Camel connector and a Claude plugin that teaches Claude two everyday sales workflows, so you can ask for content in plain words, build a page for a buyer, and check who opened it without leaving your assistant.
 
 You need a Content Camel account. Any plan works, including the free Solo plan. Sign in with the same login you use for the app (Google, SSO or password). Full setup guide: [contentcamel.io/help/ai-assistants](https://www.contentcamel.io/help/ai-assistants/).
 

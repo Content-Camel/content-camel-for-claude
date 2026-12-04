@@ -15,8 +15,12 @@
     "sales",
     "marketing",
     "sales enablement",
+    "buyer enablement",
     "content",
-    "prospect pages"
+    "prospect pages",
+    "deal rooms"
   ],
-  "privacyPolicyUrl": "https://www.contentcamel.io/privacy/"
+  "privacyPolicyUrl": "https://www.contentcamel.io/privacy/",
+  "documentationUrl": "https://www.contentcamel.io/help/ai-assistants/",
+  "termsOfServiceUrl": "https://www.contentcamel.io/terms/"
 }
