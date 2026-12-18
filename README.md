@@ -4,63 +4,9 @@ Content Camel is a sales and buyer enablement platform: where a company keeps th
 
 You need a Content Camel account. Any plan works, including the free Solo plan. Sign in with the same login you use for the app (Google, SSO or password). Full setup guide: [contentcamel.io/help/ai-assistants](https://www.contentcamel.io/help/ai-assistants/).
 
-## Connect in Claude
+## Getting started
 
-1. In Claude, open **Customize → Connectors**.
-2. Find **Content Camel** and click **Connect**.
-3. Sign in with your Content Camel account and approve the permissions.
-
-Not listed for you yet? Choose **Add custom connector**, name it Content Camel and paste this address:
-
-```
-https://mcp.contentcamel.io/mcp
-```
-
-On Claude Team or Enterprise, members click Request and the Owner enables Content Camel; then each member connects and signs in.
-
-### Install the plugin (connector plus skills)
-
-The plugin adds the connector and two skills (below). In Claude Code:
-
-```
-/plugin marketplace add Content-Camel/content-camel-for-claude
-/plugin install content-camel@content-camel-for-claude
-```
-
-Or load a local copy: `claude --plugin-dir ./content-camel-for-claude`. Run `/mcp` to sign in to Content Camel.
-
-## Connect in ChatGPT
-
-The ChatGPT directory listing is on its way. Until then, if your ChatGPT plan allows developer mode, add a custom connector in ChatGPT's settings with the same address, `https://mcp.contentcamel.io/mcp`, and sign in with your Content Camel account.
-
-## Connect in Cursor and VS Code
-
-Cursor, in `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project):
-
-```json
-{
-  "mcpServers": {
-    "content-camel": {
-      "url": "https://mcp.contentcamel.io/mcp"
-    }
-  }
-}
-```
-
-VS Code, in `.vscode/mcp.json`:
-
-```json
-{
-  "servers": {
-    "content-camel": {
-      "type": "http",
-      "url": "https://mcp.contentcamel.io/mcp"
-    }
-  }
-}
-```
-
-The editor opens a browser window to sign in the first time a tool runs. No API key is needed.
+Add the Content Camel plugin, then sign in with your Content Camel account when Claude asks. On Claude Team or Enterprise, an Owner enables Content Camel for the organization first. Step-by-step help for Claude and other assistants: [contentcamel.io/help/ai-assistants](https://www.contentcamel.io/help/ai-assistants/).
 
 ## The skills
 
@@ -93,7 +39,7 @@ Read tools only look; write tools create something new in your Content Camel acc
 
 - It sees only what you can see in Content Camel, with the permissions you approve when you connect. Admin-only reports stay admin-only.
 - It can create prospect pages and share links, and only when you ask. Claude asks you to approve each of these before it runs. Anything it creates shows up in Content Camel under your name, where you can edit or remove it.
-- It cannot upload, edit or delete content, change or delete existing pages, change settings, or send email or messages. Content Camel does not email your buyer; you send the link yourself.
+- It cannot upload, edit or delete content, change or delete existing pages, change your account, or send email or messages. Content Camel does not email your buyer; you send the link yourself.
 
 ## This plugin does not watch or record anyone
 
@@ -101,7 +47,7 @@ The plugin and its connector record nothing about anyone. Links and pages made t
 
 ## Data and privacy
 
-This plugin contains no code that runs on your computer. It declares one connection, to Content Camel's server at `https://mcp.contentcamel.io/mcp`. When you use a Content Camel tool, Claude sends that server your request (for example, your search words, or the prospect name and greeting for a new page), signed in as you through OAuth. Nothing is sent anywhere else. You can disconnect at any time in Content Camel under **Settings → Use in Claude & ChatGPT**, or from the assistant's list of connectors.
+This plugin contains no code that runs on your computer. It declares one connection, to Content Camel's server at `https://mcp.contentcamel.io/mcp`. When you use a Content Camel tool, Claude sends that server your request (for example, your search words, or the prospect name and greeting for a new page), signed in as you through OAuth. Nothing is sent anywhere else. You can disconnect at any time from your Content Camel account or from Claude.
 
 - Privacy policy: [contentcamel.io/privacy](https://www.contentcamel.io/privacy/)
 - Support: [contentcamel.io/support](https://www.contentcamel.io/support/)
@@ -114,10 +60,6 @@ This plugin contains no code that runs on your computer. It declares one connect
 4. Which links have I shared, and has anyone opened them?
 5. Which of our content gets opened most?
 
-## What's in this repository
-
-- `.claude-plugin/plugin.json`, `.mcp.json`, `skills/`: the Claude plugin.
-- `.claude-plugin/marketplace.json`: lets Claude Code install the plugin from this repository.
-- `server.json`: the connector's entry in the official MCP registry (`io.contentcamel/content-camel`).
+## About this repository
 
 The Content Camel server itself is hosted by Content Camel and is not part of this repository. Licensed under MIT; see [LICENSE](LICENSE).
