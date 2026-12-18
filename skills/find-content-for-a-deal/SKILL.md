@@ -20,7 +20,7 @@ Uses the Content Camel connector. If its tools are not available, tell the user 
 4. **Present the list.** For each asset: its title, one line on why it fits this deal, and its share link. Order by how useful it is to send first. Base every "why" on the asset's title, description or snippet; do not invent results, numbers or customer names.
 
 5. **Offer next steps.** Ask whether the user wants to:
-   - send one asset as a tracked link for this prospect: `create_personalized_link` with the asset id and exactly one of the prospect's email, company name or a note;
+   - send one asset as a share link for this prospect: `create_personalized_link` with the asset id and exactly one of the prospect's email, company name or a note;
    - put several on one prospect page: `create_prospect_site` with `source.assetIds`, `prospect.companyName` and an optional short `greeting`.
    Both create something in the user's Content Camel account, and Claude will ask the user to approve the call. Do not create anything before the user says which.
 
