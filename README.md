@@ -1,12 +1,12 @@
 # Content Camel for Claude
 
-Content Camel is a sales and buyer enablement platform: where a company keeps the content its sales team sends, such as decks, case studies, one-pagers and videos. Marketing curates it; reps share it as share links and prospect pages (deal rooms), and see who opened what. This repository holds the Content Camel connector and a Claude plugin that teaches Claude two everyday sales workflows, so you can ask for content in plain words, build a page for a buyer, and check who opened it without leaving your assistant.
+Content Camel is a sales and buyer enablement platform: where a company keeps the content its sales team sends, such as decks, case studies, one-pagers and videos. Marketing curates it; reps share it as share links and prospect pages (deal rooms). This repository holds the Content Camel connector and a Claude plugin that teaches Claude two everyday sales workflows, so you can ask for content in plain words, and build a page for a buyer without leaving your assistant.
 
 It works with a Content Camel account on any plan, including the free Solo plan, and uses the same login as the app (Google, SSO or password).
 
 ## The skills
 
-- **Send content after a call.** Give Claude your call notes or transcript, or just say "send them what I promised on the call". Claude finds what was promised, searches your library, shows you its picks and a short greeting, builds a prospect page once you approve, returns the link, and offers to check later who opened it.
+- **Send content after a call.** Give Claude your call notes or transcript, or just say "send them what I promised on the call". Claude finds what was promised, searches your library, shows you its picks and a short greeting, builds a prospect page once you approve, and returns the link.
 - **Find the right content for a deal.** Describe a deal and Claude returns the 3 to 5 best assets from your library, one line each on why they fit, with share links, and offers to send them as a share link or a prospect page.
 
 ## What the connector can do
@@ -22,24 +22,15 @@ Read tools only look; write tools create something new in your Content Camel acc
 | Open a collection | The pieces inside one collection | Read |
 | List site templates | The page templates your marketers made | Read |
 | List the links I've shared | Your share links, newest first | Read |
-| See who opened a link I shared | Visits, repeat visitors, pages viewed and when | Read |
 | Check my Content Camel connection | Which account you're signed in as and what it can do | Read |
 | Create a prospect site | Builds a page for one prospect and returns its link | Write |
 | Create a personalized share link | A share link to one asset for one prospect | Write |
-| Analytics overview (admins) | Team-wide content, sites and sharing activity | Read |
-| Content performance (admins) | Which content got the most views and shares | Read |
-| Site engagement (admins) | Which sites got the most visits and engagement | Read |
-| Rep performance (admins) | How each rep is sharing and what engagement it earns | Read |
 
 ## What the assistant can and cannot change
 
-- It sees only what you can see in Content Camel, with the permissions you approve when you connect. Admin-only reports stay admin-only.
+- It sees only what you can see in Content Camel, with the permissions you approve when you connect.
 - It can create prospect pages and share links, and only when you ask. Claude asks you to approve each of these before it runs. Anything it creates shows up in Content Camel under your name, where you can edit or remove it.
 - It cannot upload, edit or delete content, change or delete existing pages, change your account, or send email or messages. Content Camel does not email your buyer; you send the link yourself.
-
-## This plugin does not watch or record anyone
-
-The plugin and its connector record nothing about anyone. Links and pages made through Claude are ordinary Content Camel share links, the same as ones made in the app. Two read-only tools, "See who opened a link I shared" and the admin-only "Rep performance", show the signed-in user reports that already exist in their Content Camel account, with that user's own permissions. Claude never sends a link or contacts anyone.
 
 ## Data and privacy
 
@@ -54,8 +45,8 @@ This plugin contains no code that runs on your computer. It declares one connect
 1. Find our case studies with real results I could send to a grocery chain.
 2. What payback can a customer expect from us? Answer from our content and tell me which documents you used.
 3. Build a prospect page for Acme Foods from the "Late-stage deals" collection, with a short greeting for their VP of Operations, and give me the link.
-4. Which links have I shared, and has anyone opened them?
-5. Which of our content gets opened most?
+4. Which links have I shared this month?
+5. What's in our "Late-stage deals" collection?
 
 ## About this repository
 
