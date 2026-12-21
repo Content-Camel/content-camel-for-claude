@@ -2,11 +2,7 @@
 
 Content Camel is a sales and buyer enablement platform: where a company keeps the content its sales team sends, such as decks, case studies, one-pagers and videos. Marketing curates it; reps share it as share links and prospect pages (deal rooms), and see who opened what. This repository holds the Content Camel connector and a Claude plugin that teaches Claude two everyday sales workflows, so you can ask for content in plain words, build a page for a buyer, and check who opened it without leaving your assistant.
 
-You need a Content Camel account. Any plan works, including the free Solo plan. Sign in with the same login you use for the app (Google, SSO or password). Full setup guide: [contentcamel.io/help/ai-assistants](https://www.contentcamel.io/help/ai-assistants/).
-
-## Getting started
-
-Add the Content Camel plugin, then sign in with your Content Camel account when Claude asks. On Claude Team or Enterprise, an Owner enables Content Camel for the organization first. Step-by-step help for Claude and other assistants: [contentcamel.io/help/ai-assistants](https://www.contentcamel.io/help/ai-assistants/).
+It works with a Content Camel account on any plan, including the free Solo plan, and uses the same login as the app (Google, SSO or password).
 
 ## The skills
 
@@ -24,7 +20,7 @@ Read tools only look; write tools create something new in your Content Camel acc
 | Open one piece of content | Title, description, tags and share link for one asset | Read |
 | List collections | Your collections and how many pieces each holds | Read |
 | Open a collection | The pieces inside one collection | Read |
-| List site templates | The page templates your marketers set up | Read |
+| List site templates | The page templates your marketers made | Read |
 | List the links I've shared | Your share links, newest first | Read |
 | See who opened a link I shared | Visits, repeat visitors, pages viewed and when | Read |
 | Check my Content Camel connection | Which account you're signed in as and what it can do | Read |
@@ -51,6 +47,7 @@ This plugin contains no code that runs on your computer. It declares one connect
 
 - Privacy policy: [contentcamel.io/privacy](https://www.contentcamel.io/privacy/)
 - Support: [contentcamel.io/support](https://www.contentcamel.io/support/)
+- Help: [contentcamel.io/help/ai-assistants](https://www.contentcamel.io/help/ai-assistants/)
 
 ## Try asking
 

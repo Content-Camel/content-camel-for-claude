@@ -7,7 +7,7 @@ description: Send a prospect the content promised on a sales call. Use when the 
 
 Turns a call into a prospect page the rep can send: find what was promised, pull it from the company's Content Camel library, build one page for the buyer with a short greeting, and hand back the link.
 
-Uses the Content Camel connector. If its tools are not available, tell the user to connect Content Camel first (Customize → Connectors in Claude) and stop.
+Uses the Content Camel connector. If its tools are not available, tell the user Content Camel is not connected yet, and stop.
 
 ## Steps
 
@@ -38,4 +38,4 @@ Uses the Content Camel connector. If its tools are not available, tell the user 
 
 - Only content the user can already see in Content Camel is searchable.
 - The connector cannot edit or delete a site after it is created, change content, or send messages. Point the user to the Content Camel app for those.
-- If a tool returns an error (for example, no share domain set up yet), show the error's message and what it suggests; do not retry in a loop.
+- If a tool returns an error (for example, no share domain yet), show the error's message and what it suggests; do not retry in a loop.

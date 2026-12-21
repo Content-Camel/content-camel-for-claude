@@ -7,7 +7,7 @@ description: Pick the 3 to 5 best pieces of sales content for a deal. Use when t
 
 Turns a deal description into a short list of the strongest assets from the company's Content Camel library, each with one line on why it fits, ready to share.
 
-Uses the Content Camel connector. If its tools are not available, tell the user to connect Content Camel first (Customize → Connectors in Claude) and stop.
+Uses the Content Camel connector. If its tools are not available, tell the user Content Camel is not connected yet, and stop.
 
 ## Steps
 
