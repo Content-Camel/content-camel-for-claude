@@ -1,53 +1,22 @@
-# Content Camel for Claude
+# Content Camel
 
-Content Camel is a sales and buyer enablement platform: where a company keeps the content its sales team sends, such as decks, case studies, one-pagers and videos. Marketing curates it; reps share it as share links and prospect pages (deal rooms). This repository holds the Content Camel connector and a Claude plugin that teaches Claude two everyday sales workflows, so you can ask for content in plain words, and build a page for a buyer without leaving your assistant.
+Find the right sales content in your company's Content Camel library and build a page for a prospect, from a conversation with Claude.
 
-It works with a Content Camel account on any plan, including the free Solo plan, and uses the same login as the app (Google, SSO or password).
+## Use it
 
-## The skills
+- Describe a deal and ask what to send. Claude returns the three to five best assets, with one line on why each fits and a share link.
+- Paste your call notes and ask Claude to send what you promised. Claude shows its picks and a short greeting, builds a prospect page once you approve, and gives you the link to send yourself.
+- Ask a question, such as "what payback do customers see?", and Claude answers from your company's documents and names the ones it used.
 
-- **Send content after a call.** Give Claude your call notes or transcript, or just say "send them what I promised on the call". Claude finds what was promised, searches your library, shows you its picks and a short greeting, builds a prospect page once you approve, and returns the link.
-- **Find the right content for a deal.** Describe a deal and Claude returns the 3 to 5 best assets from your library, one line each on why they fit, with share links, and offers to send them as a share link or a prospect page.
+Claude asks you to approve each page or link before it creates one. It cannot edit or delete content, and it never sends email or messages.
 
-## What the connector can do
+## Data
 
-Read tools only look; write tools create something new in your Content Camel account. Nothing is ever edited or deleted.
-
-| Tool | What it does | Type |
-|---|---|---|
-| Search the content library | Finds decks, case studies and other content by topic, with share links | Read |
-| Ask the content library a question | Answers from your company's content and names the documents used | Read |
-| Open one piece of content | Title, description, tags and share link for one asset | Read |
-| List collections | Your collections and how many pieces each holds | Read |
-| Open a collection | The pieces inside one collection | Read |
-| List site templates | The page templates your marketers made | Read |
-| List the links I've shared | Your share links, newest first | Read |
-| Check my Content Camel connection | Which account you're signed in as and what it can do | Read |
-| Create a prospect site | Builds a page for one prospect and returns its link | Write |
-| Create a personalized share link | A share link to one asset for one prospect | Write |
-
-## What the assistant can and cannot change
-
-- It sees only what you can see in Content Camel, with the permissions you approve when you connect.
-- It can create prospect pages and share links, and only when you ask. Claude asks you to approve each of these before it runs. Anything it creates shows up in Content Camel under your name, where you can edit or remove it.
-- It cannot upload, edit or delete content, change or delete existing pages, change your account, or send email or messages. Content Camel does not email your buyer; you send the link yourself.
-
-## Data and privacy
-
-This plugin contains no code that runs on your computer. It declares one connection, to Content Camel's server at `https://mcp.contentcamel.io/mcp`. When you use a Content Camel tool, Claude sends that server your request (for example, your search words, or the prospect name and greeting for a new page), signed in as you through OAuth. Nothing is sent anywhere else. You can disconnect at any time from your Content Camel account or from Claude.
+The plugin sends your requests, such as search words or the prospect name and greeting for a new page, to your Content Camel account through mcp.contentcamel.io. It stores nothing itself and runs no code on your computer.
 
 - Privacy policy: [contentcamel.io/privacy](https://www.contentcamel.io/privacy/)
 - Support: [contentcamel.io/support](https://www.contentcamel.io/support/)
-- Help: [contentcamel.io/help/ai-assistants](https://www.contentcamel.io/help/ai-assistants/)
 
-## Try asking
+## License
 
-1. Find our case studies with real results I could send to a grocery chain.
-2. What payback can a customer expect from us? Answer from our content and tell me which documents you used.
-3. Build a prospect page for Acme Foods from the "Late-stage deals" collection, with a short greeting for their VP of Operations, and give me the link.
-4. Which links have I shared this month?
-5. What's in our "Late-stage deals" collection?
-
-## About this repository
-
-The Content Camel server itself is hosted by Content Camel and is not part of this repository. Licensed under MIT; see [LICENSE](LICENSE).
+MIT

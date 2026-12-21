@@ -1,7 +1,7 @@
 {
   "name": "content-camel",
   "displayName": "Content Camel",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Find the right sales content and build a page for a prospect, using your company's Content Camel library from inside Claude.",
   "icon": ".claude-plugin/icon.png",
   "author": {
