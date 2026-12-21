@@ -5,13 +5,13 @@
     "url": "https://www.contentcamel.io"
   },
   "metadata": {
-    "description": "The Content Camel plugin for Claude: find, share and track sales content."
+    "description": "The Content Camel plugin for Claude: find and share sales content."
   },
   "plugins": [
     {
       "name": "content-camel",
       "source": "./",
-      "description": "Find, share and track sales content from Claude."
+      "description": "Find and share sales content from Claude."
     }
   ]
 }

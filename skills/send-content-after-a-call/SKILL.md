@@ -32,8 +32,6 @@ Uses the Content Camel connector. If its tools are not available, tell the user 
 
 7. **Return the link.** Give the share link from the result, the page title, and the list of what is on it. Mention they can edit the page in Content Camel before or after sending. Content Camel does not send email: the rep sends the link themselves.
 
-8. **Offer the follow-up.** Ask whether they want to check later who opened it. When they do, call `my_shares` to find the link, then `share_engagement` with its id, and summarise visits, repeat visitors and the pages they spent time on.
-
 ## Limits
 
 - Only content the user can already see in Content Camel is searchable.
